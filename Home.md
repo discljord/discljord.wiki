@@ -54,5 +54,3 @@ Very little has been said about actually handling events up until now, and this 
 ## Future Plans
 
 My current plans for discljord are to continue making bots with it and begin to pull out some commonalities in how event handling is done and in things like commands, etc. Once I've determined some of those commonalities, I'll begin making some additional namespaces which you can pull from to help with those common tasks, as discljord becomes more fully-featured as a bot-making DSL, and not just a library to handle the networking.
-
-Some of my current experiments into this can be seen here: https://github.com/IGJoshua/alexis-texas-github
