@@ -8,6 +8,7 @@ https://github.com/NPException/Clojure-Quotes-Bot
 ### Test Projects
 These are projects that I work on, potentially for servers I'm in, or to attempt to experiment with different APIs for discljord or associated libraries.
 
-https://github.com/IGJoshua/alexis-texas-github
+https://github.com/IGJoshua/alexis-texas-github <br>
+https://github.com/IGJoshua/casino
 
 This bot primarily includes some experiments into how commands can be parsed.
