@@ -2,7 +2,8 @@ Any open-source bots which use discljord can be featured on this page, if you'd 
 
 https://github.com/johnnyjayjay/poker <br>
 https://github.com/kiranshila/oofbot <br>
-https://github.com/pmonks/futbot
+https://github.com/pmonks/futbot <br>
+https://github.com/NPException/Clojure-Quotes-Bot
 
 ### Test Projects
 These are projects that I work on, potentially for servers I'm in, or to attempt to experiment with different APIs for discljord or associated libraries.
